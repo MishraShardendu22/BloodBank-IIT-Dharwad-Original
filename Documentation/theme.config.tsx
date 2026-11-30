@@ -15,7 +15,7 @@ const config: DocsThemeConfig = {
     link: 'https://github.com/MishraShardendu22',
   },
   chat: {
-    link: 'https://www.linkedin.com/in/shardendumishra22/',
+    link: 'https://www.linkedin.com/in/mishrashardendu22/',
     icon: <Linkedin size={20} />, 
   },
   footer: {
